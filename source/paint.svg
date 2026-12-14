@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="palette" width="0" height="0" aria-hidden="true">
+<defs>
+  <!-- The pigments. Each flower is drawn around its own centre. -->
+  <linearGradient id="stem" x2="1" y2=".1">
+    <stop stop-color="#385330"/><stop offset=".37" stop-color="#adb869"/><stop offset=".62" stop-color="#7a984b"/><stop offset="1" stop-color="#294c35"/>
+  </linearGradient>
+  <radialGradient id="tulipSilk" cx=".26" cy=".09" r=".92">
+    <stop stop-color="#ffefe0"/><stop offset=".4" stop-color="#ffaab0"/><stop offset=".8" stop-color="#db3c5e"/><stop offset="1" stop-color="#9c2741"/>
+  </radialGradient>
+  <!-- Small marks around the stationery. -->
+  <path id="heart" d="M1 12C-2 9-16 1-13-8C-10-15-3-11 0-5C4-15 13-14 14-8C16-1 8 5 1 12Z" fill="#de5a70"/>
+  <path id="inkHeart" d="M1 12C-4 6-18-3-13-10C-9-16-1-10 0-5C2-11 10-17 14-11C21-1 4 9 2 14" stroke="#dd6573" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+  <path id="glint" fill="#dc9e42" d="M0-17C1-5 3-2 12 0C2 1 2 5 0 17C-1 6-3 2-12 0C-3-1-2-6 0-17Z"/>
+  <g id="shine">
+    <use href="#glint"/><use href="#glint" transform="translate(14 -16) scale(.45)"/>
+    <circle cx="-11" cy="12" r="2.3" fill="#d69748"/>
+  </g>
+  <g id="petal">
+    <path fill="url(#tulipSilk)" d="M-18-14C-6-21 10-20 18-6Q26 10-3 19Q-2 8-14 4Q-25-1-18-14Z"/>
+    <path fill="#d85673" opacity=".31" d="M-18-14C-18-4 8-5 16-8Q23 2 12 10Q9-2-12 1Z"/>
+    <path fill="none" stroke="#ffded4" stroke-width="2" d="M-14-14Q-4-19 7-13"/>
+  </g>
+  <g id="corner">
+    <use href="#branch" transform="translate(104 -5) rotate(111) scale(1.06 1.15)" opacity=".76"/>
+    <use href="#branch" transform="translate(6 74) rotate(149) scale(.88 1.1)" opacity=".8"/>
+    <use href="#spear" transform="translate(0 0) rotate(105) scale(1.4 1.39)"/>
+    <use href="#spear" transform="translate(-3 31) rotate(160) scale(1.4 1.03)"/>
+    <path d="M-3-4Q113 33 180 108M-9 42Q43 89 52 150" stroke="#869462" fill="none" stroke-width="7"/>
+    <use href="#spray" transform="translate(80 59) rotate(120) scale(.93)"/>
+    <use href="#spray" transform="translate(29 101) rotate(159) scale(.86)"/>
+    <use href="#spear" transform="translate(-30 -31) rotate(131) scale(-1.3 1.28)"/>
+    <use href="#leaf" transform="translate(79 95) rotate(152) scale(1.14)"/>
+    <use href="#tulip" transform="translate(179 105) rotate(126) scale(1.03 1.09)"/>
+    <use href="#bud" transform="translate(51 164) rotate(166) scale(.83 .95)"/>
+    <use href="#fork" transform="translate(56 60) rotate(134) scale(1.13)"/>
+    <use href="#daisy" transform="translate(87 54) rotate(17) scale(.96 .89)"/>
+    <use href="#daisy" transform="translate(5 102) rotate(-25) scale(.68 .65)"/>
+    <use href="#shine" transform="translate(134 211) scale(.66)"/>
+    <circle cx="304" cy="99" r="2.5" fill="#eeb577"/>
+    <circle cx="289" cy="112" r="3.4" fill="#f6b681"/>
+    <circle cx="282" cy="105" r="1.8" fill="#dc995e"/>
+  </g>
+  <g id="gardenCorner">
+    <use href="#branch" transform="translate(91 22) rotate(95) scale(-1 1.12)"/>
+    <use href="#spear" transform="translate(32 -11) rotate(114) scale(1.21 1.31)"/>
+    <use href="#branch" transform="translate(14 88) rotate(164) scale(1.09 1.12)"/>
+    <use href="#spear" transform="translate(1 -18) rotate(151) scale(-1.1 1.29)"/>
+    <use href="#spray" transform="translate(57 32) rotate(125) scale(1 .99)"/>
+    <use href="#spray" transform="translate(42 84) rotate(164) scale(.92 .83)"/>
+    <use href="#leaf" transform="translate(12 30) rotate(106) scale(-1.25 1.3)"/>
+    <use href="#silkBud" transform="translate(198 46) rotate(110) scale(.91 .97)"/>
+    <use href="#openTulip" transform="translate(71 148) rotate(150) scale(1.14 1.22)"/>
+    <use href="#fieldDaisy" transform="translate(123 82) rotate(39) scale(1.1 .94)"/>
+    <use href="#daisy" transform="translate(29 46) rotate(-2) scale(.79 .91)"/>
+    <use href="#fork" transform="translate(102 121) rotate(120) scale(.85)"/>
+    <use href="#glint" transform="translate(154 181) scale(.48)"/>
+  </g>
+  <g id="tucked">
+    <use href="#branch" transform="translate(121 125) rotate(-51) scale(.83 .9)"/>
+    <use href="#branch" transform="translate(107 111) rotate(-11) scale(-.76 .84)"/>
+    <use href="#spray" transform="translate(129 136) rotate(-30) scale(1.02)"/>
+    <use href="#daisy" transform="translate(54 -17) rotate(-16) scale(.96 .92)"/>
+    <use href="#spear" transform="translate(453 102) rotate(50) scale(1.1 1.29)"/>
+    <use href="#branch" transform="translate(504 173) rotate(55) scale(-.83 .95)"/>
+    <path d="M452 138Q490 23 536-23" stroke="#91a359" fill="none" stroke-width="8"/>
+    <use href="#bud" transform="translate(545 -31) rotate(38) scale(1.08 1.17)"/>
+    <use href="#spray" transform="translate(512 133) rotate(36) scale(.97)"/>
+  </g>
+
+  <linearGradient id="blush" x1=".1" y1=".2" x2=".78" y2=".98">
+    <stop stop-color="#ffd3c3"/><stop offset=".29" stop-color="#f5b7b2"/><stop offset=".73" stop-color="#eb9d9d"/><stop offset="1" stop-color="#e18c87"/>
+  </linearGradient>
+  <linearGradient id="pocket" x1=".04" y1=".05" x2=".94" y2=".97">
+    <stop stop-color="#e99d95"/><stop offset=".21" stop-color="#ffcbbe"/><stop offset=".45" stop-color="#ffdad0"/>
+    <stop offset=".88" stop-color="#ffc1b8"/><stop offset="1" stop-color="#f5a8a5"/>
+  </linearGradient>
+  <radialGradient id="peony" cx=".26" cy=".01" r=".97">
+    <stop stop-color="#ffe5d8"/><stop offset=".47" stop-color="#ffd2c8"/>
+    <stop offset=".83" stop-color="#fac1ba"/><stop offset="1" stop-color="#f4aba7"/>
+  </radialGradient>
+  <linearGradient id="lining" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#ffc8c3"/><stop offset=".53" stop-color="#f9959b"/><stop offset="1" stop-color="#bc5067"/>
+  </linearGradient>
+  <pattern id="dotted" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="2" fill="#fff2da"/><circle cx="21" cy="21" r="2" fill="#ffe9df"/>
+  </pattern>
+  <!-- Uneven poured wax and a pressed heart. The raised edge catches the window light. -->
+  <radialGradient id="wax" cx=".39" cy=".24" r=".8">
+    <stop stop-color="#fb6a60"/><stop offset=".26" stop-color="#df323a"/><stop offset=".67" stop-color="#b21229"/><stop offset=".94" stop-color="#7d1120"/><stop offset="1" stop-color="#d23941"/>
+  </radialGradient>
+  <linearGradient id="rim" x1=".15" y1=".1" x2=".7" y2=".98">
+    <stop stop-color="#ff8b76"/><stop offset=".11" stop-color="#ea393c"/><stop offset=".35" stop-color="#a21322"/><stop offset=".57" stop-color="#c12230"/><stop offset=".83" stop-color="#800b1e"/><stop offset=".97" stop-color="#d52f36"/><stop offset="1" stop-color="#6c1423"/>
+  </linearGradient>
+  <linearGradient id="pressedWax" x1=".3" y1=".1" x2=".57" y2=".96">
+    <stop stop-color="#650d1a"/><stop offset=".13" stop-color="#921124"/><stop offset=".46" stop-color="#ba1727"/>
+    <stop offset=".9" stop-color="#d22e37"/><stop offset="1" stop-color="#ef5a50"/>
+  </linearGradient>
+  <path id="waxShape" d="M-1-51C10-49 18-55 30-45C42-42 47-27 48-18C50-10 55-2 50 10C53 21 45 27 38 35C30 45 20 46 8 50C-4 52-6 48-17 49C-29 47-43 35-44 26C-49 16-55 10-51-3C-51-14-46-14-45-23C-46-33-32-42-27-43Q-18-55-1-51Z"/>
+  <path id="sealHeart" d="M0 25C-4 22-30 4-28-12C-27-27-9-29 0-15C13-31 29-23 28-10C28 3 12 15 0 25Z"/>
+  <g id="seal">
+    <use href="#waxShape" x="1" y="3.6" fill="#611321" stroke="#68202a" stroke-width="1"/>
+    <use href="#waxShape" fill="url(#rim)" stroke="#a62627" stroke-width="1.5"/>
+    <use href="#waxShape" transform="scale(.94)" stroke="#f5675c" stroke-opacity=".72" stroke-width="2" fill="none"/>
+    <path d="M-45-13Q-45-33-29-38M-21-44Q-12-52 4-46M27-43Q46-35 45-16M-48 1Q-49 12-43 17M37 33Q45 26 47 18" stroke="#ffb795" stroke-linecap="round" stroke-width="2" fill="none"/>
+    <path d="M-33-32Q-31-38-22-40Q-29-34-33-32M-10-49L-4-49L0-47L-9-44Z" fill="#ffd4bd"/>
+    <circle cx="1.2" cy="1" r="41" fill="#680a1b" stroke="#f96e60" stroke-width="1.8"/>
+    <circle r="39.8" fill="url(#wax)"/>
+    <circle r="36.7" fill="url(#pressedWax)" stroke="#950f24" stroke-width="1.6"/>
+    <path d="M-34-14A36 36 0 0 1 0-37M14 34A36 36 0 0 0 36 4" stroke="#ff9782" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <circle r="33" fill="none" stroke="#ff9376" stroke-opacity=".5" stroke-linecap="round" stroke-width="1.65" stroke-dasharray=".21 4.16"/>
+    <use href="#sealHeart" y="3.1" x="1" fill="#6c0c22" stroke="#8c1225" stroke-width="2"/>
+    <use href="#sealHeart" fill="url(#wax)" stroke="#e74844" stroke-width="1.3"/>
+    <path d="M-25-10Q-23-26-9-20M5-16Q16-26 23-17M-24-3L-22 1" fill="none" stroke="#ffa18c" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-22-12Q-19-20-12-18Q-20-14-20-8Z" fill="#ffe5cd" opacity=".63"/>
+    <circle cx="-16" cy="-16" r="1.65" fill="#ffd5b1"/>
+    <circle cx="52" cy="28" r="3.2" fill="url(#wax)"/>
+    <circle cx="-42" cy="-37" r="2.7" fill="url(#wax)"/>
+  </g>
+  <g id="pressedSprig">
+    <path d="M-65 41Q-8-2 87-60M-51 42Q-21 6 37-28" stroke="#6f6334" fill="none" stroke-width="2.2"/>
+    <use href="#leaf" transform="translate(37 -30) rotate(17) scale(.39 .72)"/>
+    <use href="#leaf" transform="translate(45 -33) rotate(79) scale(-.37 .78)"/>
+    <use href="#leaf" transform="translate(70 -49) rotate(38) scale(.38 .61)"/>
+    <use href="#sprig" transform="translate(45 -33) rotate(46) scale(.93 .96)"/>
+    <use href="#fork" transform="translate(48 -29) rotate(83) scale(.72 .81)"/>
+    <use href="#fork" transform="translate(36 -30) rotate(16) scale(.56 .68)"/>
+  </g>
+  <path id="fold" d="M1 9Q0 0 10 0H589Q602 0 599 10L324 198Q302 214 278 200Z"/>
+  <g id="lid">
+    <use href="#fold" fill="url(#peony)" stroke="#e98689" stroke-width="1.6"/>
+    <path d="M3 7Q3 2 13 2H589Q596 2 597 6" fill="none" stroke="#ffede1" stroke-width="3.6" opacity=".86"/>
+    <path d="M14 5L283 190Q300 201 319 188L585 5" fill="none" stroke="#a4564a" stroke-dasharray="4 4" stroke-linecap="round" stroke-width="1.1" opacity=".58"/>
+    <path d="M4 9L273 194M596 9L327 193" stroke="#fff1e2" stroke-width="2" opacity=".63" fill="none"/>
+  </g>
+  <g id="liner">
+    <use href="#fold" fill="url(#peony)" stroke="#e58590" stroke-width="2"/>
+    <use href="#fold" fill="url(#dotted)" opacity=".78" transform="translate(36 0) scale(.88)"/>
+  </g>
+  <g id="littleSprig">
+    <path d="M0 0Q15-39 56-72M15-30L17-63M28-46L59-48" fill="none" stroke="#b7746c" stroke-width="1.9"/>
+    <path fill="#be7670" d="M6-14Q-10-29 4-50Q12-38 6-14M16-26Q34-45 53-33Q38-23 16-26M36-51Q24-69 42-83Q45-69 36-51M1-3Q13-22 32-13Q20-4 1-3"/>
+    <use href="#baby" transform="translate(58 -70) scale(1.05)"/>
+    <use href="#baby" transform="translate(16 -62) scale(.87)"/>
+    <use href="#baby" transform="translate(59 -46) scale(.7)"/>
+  </g>
+  <g id="envelopeFront">
+    <path d="M1 7L300 212L599 7V381Q599 390 588 390H12Q1 390 1 380Z" fill="url(#blush)" stroke="#e88789" stroke-width="2"/>
+    <path d="M4 11V380M596 10V381" stroke="#ffd9cf" stroke-width="3" fill="none"/>
+    <path d="M4 383L272 143Q301 126 329 143L596 383Z" fill="#e1858b" opacity=".47"/>
+    <path d="M2 381L273 149Q298 130 326 149L598 381Q598 390 586 390H12Q2 390 2 381Z" fill="url(#pocket)" stroke="#e78e91" stroke-width="1.6"/>
+    <path d="M3 382L270 153M330 153L596 382" fill="none" stroke="#fff0e2" stroke-width="1.65"/>
+    <path d="M4 382Q4 388 14 388H588Q595 388 596 383" fill="none" stroke="#ffded8" stroke-width="2.4"/>
+    <g opacity=".73">
+      <use href="#littleSprig" transform="translate(31 374) rotate(29) scale(.67)"/>
+      <use href="#littleSprig" transform="translate(569 374) scale(-.67 .67) rotate(29)"/>
+    </g>
+  </g>
+</defs>
+</svg>

@@ -1,0 +1,147 @@
+<svg class="bouquet" viewBox="0 0 600 740" aria-hidden="true">
+  <defs>
+    <linearGradient id="peach" x1=".2" y1=".2" x2=".73" y2=".69">
+      <stop stop-color="#f0b596"/><stop offset=".22" stop-color="#ffdfbb"/>
+      <stop offset=".58" stop-color="#ffd5b2"/><stop offset=".88" stop-color="#f3af8c"/><stop offset="1" stop-color="#d08a6b"/>
+    </linearGradient>
+    <linearGradient id="apricot" x1=".1" y1=".6" x2=".94" y2=".38">
+      <stop stop-color="#b96d54"/><stop offset=".13" stop-color="#f4ad87"/><stop offset=".39" stop-color="#ffdbb4"/>
+      <stop offset=".71" stop-color="#ffead0"/><stop offset=".95" stop-color="#f9bb90"/><stop offset="1" stop-color="#ffdfc8"/>
+    </linearGradient>
+    <linearGradient id="fan" x1="0" y1=".58" x2="1" y2=".5">
+      <stop stop-color="#c17557"/><stop offset=".09" stop-color="#ffc39c"/><stop offset=".27" stop-color="#ffdeb7"/>
+      <stop offset=".38" stop-color="#f5b589"/><stop offset=".46" stop-color="#fcd0a6"/>
+      <stop offset=".65" stop-color="#ffeed6"/><stop offset=".83" stop-color="#e4a07d"/><stop offset="1" stop-color="#f4c69a"/>
+    </linearGradient>
+    <linearGradient id="crease" x1="0" y1=".5" x2="1" y2=".5">
+      <stop stop-color="#b66f4b" stop-opacity=".05"/><stop offset=".41" stop-color="#b96c4a" stop-opacity=".55"/>
+      <stop offset=".49" stop-color="#bd724e" stop-opacity=".77"/><stop offset=".53" stop-color="#fff1d4" stop-opacity=".89"/>
+      <stop offset="1" stop-color="#ffe6bb" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="satin" x1=".01" y1=".5" x2=".97" y2=".39">
+      <stop stop-color="#98203c"/><stop offset=".09" stop-color="#de5163"/><stop offset=".23" stop-color="#ff9497"/>
+      <stop offset=".34" stop-color="#ffbdb1"/><stop offset=".43" stop-color="#ff989a"/><stop offset=".63" stop-color="#e5506a"/>
+      <stop offset=".79" stop-color="#bf2b4f"/><stop offset=".94" stop-color="#972044"/><stop offset="1" stop-color="#5c142a"/>
+    </linearGradient>
+    <linearGradient id="silk" x1=".47" y1="0" x2=".51" y2="1">
+      <stop stop-color="#f9a19a"/><stop offset=".1" stop-color="#ffc2b6"/><stop offset=".24" stop-color="#e04a60"/>
+      <stop offset=".43" stop-color="#b52048"/><stop offset=".67" stop-color="#75172e"/>
+      <stop offset=".85" stop-color="#ba2444"/><stop offset=".98" stop-color="#f6767b"/><stop offset="1" stop-color="#ffaea3"/>
+    </linearGradient>
+    <linearGradient id="tail" x1=".1" y1=".88" x2=".75" y2=".17">
+      <stop stop-color="#b8294e"/><stop offset=".12" stop-color="#e3526e"/><stop offset=".22" stop-color="#ff9b9d"/>
+      <stop offset=".36" stop-color="#ffb6ae"/><stop offset=".53" stop-color="#ec4a65"/><stop offset=".8" stop-color="#b21c47"/>
+      <stop offset="1" stop-color="#721632"/>
+    </linearGradient>
+    <radialGradient id="foldShade" cx=".43" cy="0" r=".84">
+      <stop stop-color="#783429" stop-opacity=".78"/><stop offset=".6" stop-color="#a5573b" stop-opacity=".46"/><stop offset="1" stop-color="#a5573b" stop-opacity="0"/>
+    </radialGradient>
+    <g id="loop">
+      <path d="M-3 4C-54-46-107-72-126-44C-143-19-143 13-123 21C-89 41-38 15-3 15Z" fill="url(#silk)" stroke="#b42b45" stroke-width=".9"/>
+      <path d="M-9 4Q-91-18-121 1C-145 15-105 41-40 17Q-25 10-9 12Z" fill="url(#satin)"/>
+      <path d="M-1 3C-51 2-112-11-132 12C-147-7-121-53-106-54Q-75-60-42-34Q-12-7-1-8Z" fill="url(#satin)"/>
+      <path d="M-134 8Q-137-18-115-46M-112-49C-78-67-29-13-11-13M-128 18C-106 36-62 21-42 18" stroke="#ffe4d2" fill="none" stroke-width="1.5" opacity=".78"/>
+      <path d="M-122-26Q-81-48-21-14C-57-29-83-32-122-26M-108-8Q-45-15-15-2C-61-4-73-8-108-8" fill="#fff4e7" opacity=".29"/>
+      <path d="M-84-30Q-35-23-9-5L-16 1Q-40-17-84-30" fill="#931637" opacity=".46"/>
+      <path d="M-132 11C-116-12-49 2-15 3M-122 8Q-108 34-67 24" stroke="#fa8989" fill="none" stroke-width="1.3"/>
+    </g>
+    <g id="knot">
+      <path d="M-20-21Q-3-29 17-20Q23-9 19 8Q22 20 14 24Q-11 29-19 21Q-13 2-20-21Z" fill="url(#satin)" stroke="#96273a"/>
+      <path d="M-17-15Q-6-23 14-17L17-10Q-5-17-17-8Z" fill="#fff0e0" opacity=".55"/>
+      <path d="M-15 16Q-1 23 19 11L15 22Q-5 30-18 22Z" opacity=".71" fill="#a42040"/>
+      <path d="M-16-19Q-3-25 13-20M-16 21Q2 26 16 21" fill="none" stroke="#ffd1b9" stroke-width="1.3"/>
+    </g>
+  </defs>
+  <!-- The loose ends of the stems, then the back fold of the paper. -->
+  <g stroke="url(#stem)" stroke-width="10" fill="none">
+    <path d="M299 525L256 703M289 542L331 710M310 527L284 718M280 555L303 699M319 540L351 689M303 558L315 724M300 547L272 714"/>
+  </g>
+  <path d="M290 554L66 309L173 213L225 244L309 191L427 240L530 311L313 550" fill="url(#apricot)" stroke="#efac89" stroke-width="2"/>
+  <path d="M154 268Q315 384 454 243L486 304L297 555Z" fill="#ce715e"/>
+  <g id="foliage">
+    <path d="M105 274Q204 186 277 161Q398 187 478 270Q444 370 309 409Q141 375 105 274" fill="#244837"/>
+    <use href="#spear" transform="translate(220 305) rotate(-26) scale(.97 1.41)"/>
+    <use href="#branch" transform="translate(426 337) rotate(38) scale(-.72 1.03)"/>
+    <use href="#spear" transform="translate(270 369) rotate(-12) scale(1.25 1.8)"/>
+    <use href="#branch" transform="translate(253 303) rotate(-15) scale(1.17 1.15)"/>
+    <use href="#spear" transform="translate(272 339) rotate(24) scale(-1.66 1.49)"/>
+    <use href="#spear" transform="translate(345 403) rotate(32) scale(-1.3 1.44)"/>
+    <use href="#branch" transform="translate(394 370) rotate(41) scale(-1.2 1.16)"/>
+    <use href="#branch" transform="translate(189 358) rotate(-44) scale(.91 1.12)"/>
+    <use href="#spear" transform="translate(304 435) rotate(-25) scale(1.54 1.46)"/>
+    <use href="#spear" transform="translate(281 390) rotate(-47) scale(1.21 1.69)"/>
+    <use href="#spear" transform="translate(284 365) rotate(36) scale(1.18 1.7)"/>
+    <use href="#spear" transform="translate(232 358) rotate(-36) scale(-1.25 1.5)"/>
+    <use href="#spear" transform="translate(296 423) rotate(54) scale(-1.42 1.55)"/>
+    <use href="#branch" transform="translate(331 404) rotate(-48) scale(1.1 1.07)"/>
+    <use href="#branch" transform="translate(279 423) rotate(39) scale(.95 1.1)"/>
+    <g fill="none" stroke="url(#stem)" stroke-width="10">
+      <path d="M300 526Q283 369 277 159M286 530Q225 285 175 197M318 530Q348 370 413 228M306 534Q268 377 296 285M320 529L365 362M301 539Q279 440 194 380"/>
+    </g>
+    <use href="#spear" transform="translate(270 465) rotate(-5) scale(-1.5 1.69)"/>
+    <use href="#spear" transform="translate(311 425) rotate(21) scale(1.25 1.54)"/>
+    <use href="#spear" transform="translate(280 443) rotate(-39) scale(1 1.2)"/>
+    <use href="#spear" transform="translate(310 431) rotate(46) scale(-1.29 1.31)"/>
+  </g>
+  <g id="sprays">
+    <use href="#spray" transform="translate(230 269) rotate(-19) scale(.96 1.11)"/>
+    <use href="#spray" transform="translate(298 292) rotate(6) scale(.83 1.29)"/>
+    <use href="#spray" transform="translate(172 327) rotate(-51) scale(.84 .92)"/>
+    <use href="#spray" transform="translate(412 369) rotate(34) scale(.95 1.09)"/>
+    <use href="#spray" transform="translate(339 386) rotate(14) scale(1.05 1.05)"/>
+    <use href="#spray" transform="translate(214 404) rotate(-17) scale(.98 .89)"/>
+  </g>
+  <!-- Translucent sheets overlap around the stems, gathered where the ribbon cinches. -->
+  <g stroke-linejoin="round">
+    <path d="M269 525Q264 594 199 656Q222 670 256 669L258 681Q301 677 319 701Q331 682 349 685L393 653Q349 595 336 529Z" fill="url(#fan)"/>
+    <path d="M285 547L218 662Q239 664 257 662Q254 670 258 681L291 555Z" fill="url(#apricot)"/>
+    <path d="M285 547Q257 630 220 660L238 664L292 551M294 552Q276 633 258 680L267 679L302 551M312 551Q332 665 312 691L333 676L317 546M329 545L350 682L376 665Z" fill="url(#crease)"/>
+    <path d="M266 540L213 652Q284 646 320 698L391 653L333 536Z" fill="url(#foldShade)"/>
+    <path d="M58 327Q94 322 127 283Q210 327 314 470L328 547L265 545Q214 478 130 460Q123 384 58 327Z" fill="url(#peach)" stroke="#d49470"/>
+    <path d="M83 361Q140 376 171 362Q250 410 296 528L271 542Q213 486 146 474Q117 402 83 361" fill="url(#apricot)"/>
+    <path d="M92 369Q165 398 204 428Q174 458 162 463Q141 443 92 369" fill="url(#foldShade)"/>
+    <path d="M501 264Q524 299 564 318Q520 361 523 421Q404 474 338 554L270 545L227 482Z" fill="url(#fan)" stroke="#e0a888"/>
+    <path d="M548 352Q510 414 501 454Q402 461 346 549L292 545Q275 476 199 436Q300 367 397 368Z" fill="url(#apricot)"/>
+    <path d="M538 358Q461 383 424 418Q344 434 297 532Q321 494 354 509Q435 420 538 358" fill="url(#peach)" opacity=".75"/>
+    <path d="M203 437Q326 349 423 371L535 355Q413 429 394 450Q336 481 315 540L273 535Q258 475 203 437" fill="url(#fan)"/>
+    <path d="M158 374L178 437L193 475L277 528L315 524L485 437L517 365Z" fill="url(#foldShade)"/>
+    <path d="M295 529Q301 467 398 408Q351 471 322 529M270 545Q233 488 155 457L280 528Z" fill="#b56342" opacity=".21"/>
+    <path d="M85 362Q115 411 146 474Q215 487 264 537M547 353Q511 412 500 453Q410 468 357 531M203 437Q242 456 273 535M271 544Q253 624 220 660M316 551Q331 652 319 698" fill="none" stroke="#fff4db" stroke-width="2.1" opacity=".81"/>
+  </g>
+  <g class="edgeLeaves">
+    <use href="#cascade" transform="translate(238 332) rotate(5) scale(.87 .95)"/>
+    <use href="#cascade" transform="translate(387 339) rotate(-12) scale(-.93 .81)"/>
+    <use href="#spear" transform="translate(243 428) rotate(-48) scale(1 .92)"/>
+    <use href="#spear" transform="translate(329 416) rotate(60) scale(-1 .89)"/>
+    <use href="#spray" transform="translate(246 396) rotate(-62) scale(.86 .87)"/>
+    <use href="#spray" transform="translate(345 395) rotate(60) scale(-.98 .95)"/>
+    <use href="#leaf" transform="translate(270 351) rotate(-147) scale(.9 1.3)"/>
+    <use href="#leaf" transform="translate(331 341) rotate(139) scale(-.96 1.23)"/>
+    <use href="#fork" transform="translate(259 369) rotate(-148) scale(.97 1.13)"/>
+    <use href="#fork" transform="translate(314 374) rotate(139) scale(1.04 .98)"/>
+  </g>
+  <g id="ribbon">
+    <path d="M252 514Q292 524 351 510L350 546Q312 563 257 548Z" fill="url(#silk)"/>
+    <g transform="translate(299 533)">
+      <path d="M-12-3C-38 44-99 28-111 81Q-122 130-170 134L-144 143L-149 163C-69 148-89 101-59 82Q-4 46 5 9Z" fill="url(#tail)"/>
+      <path d="M-10-1Q-30 23-82 47C-132 73-82 116-167 134Q-120 122-95 93C-76 73-40 71-10-1" fill="url(#satin)" opacity=".62"/>
+      <path d="M-14 7C-71 81-109 21-116 113Q-132 131-166 134Q-111 131-104 86C-101 49-42 59-14 7" fill="#ffddcb" opacity=".45"/>
+      <path d="M-15 4Q-34 24-73 41M-100 110Q-117 148-146 160" fill="none" stroke="#ffd7b7" stroke-width="1.6"/>
+      <path d="M3 15Q45 102 99 96Q142 92 157 153L164 125L189 129C167 90 139 73 108 67Q57 66 17 0Z" fill="url(#satin)"/>
+      <path d="M6 19C34 65 68 57 111 61Q153 69 177 119Q145 97 109 98C45 99 27 64 6 19" fill="url(#silk)"/>
+      <path d="M21 35Q50 70 115 63Q149 72 161 96C110 66 77 106 21 35" fill="url(#satin)"/>
+      <path d="M31 51Q55 77 103 68Q144 68 168 108M121 100Q149 112 156 149" fill="none" stroke="#ffd8bb" stroke-width="1.6"/>
+      <use href="#loop" transform="rotate(4) scale(.97 1.06)"/>
+      <use href="#loop" transform="rotate(-9) scale(-1.02 1.03)"/>
+      <use href="#knot" transform="rotate(9)"/>
+    </g>
+  </g>
+</svg>
+<div id="blossoms" aria-hidden="true"></div>
+<svg class="overhang" viewBox="0 0 600 740" aria-hidden="true">
+  <g class="foreground">
+    <use href="#sprig" transform="translate(237 328) rotate(-30) scale(.81 .74)"/>
+    <use href="#fork" transform="translate(423 359) rotate(77) scale(.88 .9)"/>
+
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+A little bouquet for you
+
+1. Put pictures directly in the photos folder. JPG, JPEG, JFIF, PNG and WebP
+   work in any capitalization. Names sort naturally (2 before 10).
+2. Optional: open Letter.txt in Notepad. Keep the headings in brackets.
+   Put names under [To] and [From] or leave them blank. Write one compliment
+   per line. Save as UTF-8.
+3. Double-click Build For You.cmd after changes. Keep the source folder beside
+   the helper. It replaces index.html and leaves the original photos alone.
+4. Open index.html to preview. Send only that file directly to her, for
+   example by USB or a private file transfer. She can save it and open it
+   offline in a browser. If a phone's file preview won't open the envelope,
+   choose Open with and use a browser that runs JavaScript in local files.
+
+No photos? Each flower has an illustrated note. With one photo, each of the
+11 flowers gives it a different caption. With several, swipe or use the arrows.
+
+The HTML contains full copies of the photos, including any embedded metadata.
+Anyone with the file can extract them. The helper does not upload anything.
+If this folder is in OneDrive, your own sync settings still apply. For strictly
+local storage, keep the project and finished file outside synced folders.

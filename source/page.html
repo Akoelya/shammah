@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff8ed">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>baby sham</title>
+<link id="tabIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c63655' d='M16 29C-15 9 9-6 16 7C23-6 47 9 16 29Z'/%3E%3C/svg%3E">
+<style>
+/* LICENSE */
+/* STYLE */
+</style>
+</head>
+<body>
+<!-- PAINT -->
+<main id="scene">
+  <div class="surroundings" aria-hidden="true">
+    <svg class="windowLight" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice">
+      <g transform="translate(1106 418) rotate(-34) scale(2.54)">
+        <use href="#branch"/><use href="#branch" transform="translate(-20 -57) rotate(-39) scale(-.74 .91)"/>
+      </g>
+      <g transform="translate(-87 495) rotate(144) scale(-1.79 2.3)">
+        <use href="#branch"/><use href="#branch" transform="translate(12 -10) rotate(46) scale(-.89 1.1)"/>
+      </g>
+    </svg>
+    <svg class="corner top" viewBox="0 0 350 335"><use href="#corner"/></svg>
+    <svg class="corner bottom" viewBox="0 0 350 335"><use href="#gardenCorner"/></svg>
+    <svg class="accent upper" viewBox="0 0 200 200">
+      <use href="#inkHeart" transform="translate(112 91) rotate(21) scale(1.16)"/>
+      <use href="#heart" transform="translate(75 109) rotate(-14) scale(.64)"/>
+      <use href="#glint" transform="translate(136 56) scale(.51)"/>
+    </svg>
+    <svg class="accent lower" viewBox="0 0 200 200">
+      <use href="#inkHeart" transform="translate(84 95) rotate(-19) scale(.94)"/>
+      <use href="#shine" transform="translate(124 71) scale(.65)"/>
+      <circle cx="56" cy="120" r="2" fill="#dca444"/>
+    </svg>
+    <div id="drift"></div>
+  </div>
+
+  <section id="garden" aria-labelledby="bouquetLine" inert hidden>
+    <h1 class="hand" id="bouquetLine" tabindex="-1"></h1>
+    <div class="arrangement">
+      <!-- FLOWERS -->
+      <svg class="gardenDetails" viewBox="0 0 600 740" aria-hidden="true">
+        <use href="#shine" transform="translate(62 72) scale(.76)"/>
+        <use href="#inkHeart" transform="translate(41 129) rotate(-25) scale(.87)"/>
+        <use href="#glint" transform="translate(530 160) scale(.87)"/>
+        <use href="#shine" transform="translate(125 523) scale(.86)"/>
+        <use href="#heart" transform="translate(115 488) rotate(-16) scale(.65)"/>
+        <use href="#inkHeart" transform="translate(505 540) rotate(14) scale(.88)"/>
+        <use href="#shine" transform="translate(494 628) scale(.68)"/>
+        <use href="#petal" transform="translate(80 636) rotate(-21) scale(.76 .99)"/>
+        <use href="#petal" transform="translate(557 473) rotate(56) scale(.6 .77)"/>
+      </svg>
+      <button id="hint" class="hand" type="button">Tap a flower 🌷
+        <svg viewBox="0 0 93 59" aria-hidden="true">
+          <path d="M87 3Q97 49 8 53M19 41L5 53L24 57" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div id="choices"></div>
+      <button type="button" id="tag" aria-label="Read the folded note">
+        <svg viewBox="0 0 154 114" aria-hidden="true">
+          <path d="M6 12L147 5L150 101L10 109Z" fill="#ffebc9" stroke="#c78066" stroke-width="1.6"/>
+          <path d="M3 6L145 3L147 97L7 102Z" fill="#fff9e9" stroke="#e4b688" stroke-width="1.2"/>
+          <path d="M4 8L77 38L144 4" stroke="#f1c79c" stroke-width="1.4" fill="#fff2da"/>
+          <use href="#heart" transform="translate(76 35) scale(1.1)"/>
+          <text class="hand" x="76" y="82" text-anchor="middle" font-size="36" fill="currentColor">Read me</text>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <section id="intro" aria-label="A sealed letter">
+    <div class="post back" aria-hidden="true">
+      <svg class="tucked" viewBox="0 0 600 390"><use href="#tucked"/></svg>
+      <svg viewBox="0 0 600 390">
+        <rect width="600" height="390" rx="10" fill="url(#lining)" stroke="#e7868f" stroke-width="1.8"/>
+      </svg>
+      <svg class="flap inside" viewBox="0 0 600 390"><use href="#liner"/></svg>
+    </div>
+    <button type="button" id="envelope" class="post front" aria-label="Open your surprise">
+      <svg viewBox="0 0 600 390" aria-hidden="true">
+        <use href="#envelopeFront"/>
+        <text class="hand" id="greeting" x="299" y="329" text-anchor="middle" fill="currentColor" font-size="64"></text>
+        <use id="signatureHeart" href="#inkHeart"/>
+      </svg>
+      <svg class="flap outside" viewBox="0 0 600 390" aria-hidden="true">
+        <use class="lid" href="#lid"/>
+        <use class="stampFlowers" href="#pressedSprig" x="300" y="196"/>
+        <use class="wax" href="#seal" x="300" y="196"/>
+      </svg>
+      <svg class="details" viewBox="0 0 600 390" aria-hidden="true">
+        <use href="#shine" transform="translate(-97 85) scale(.95)"/>
+        <use href="#glint" transform="translate(217 -73) scale(.73)"/>
+        <use href="#inkHeart" transform="translate(364 -96) rotate(18) scale(1.02)"/>
+        <use href="#heart" transform="translate(335 -69) rotate(-9) scale(.55)"/>
+        <use href="#shine" transform="translate(692 210) scale(.84)"/>
+        <use href="#heart" transform="translate(-57 322) rotate(-14) scale(.77)"/>
+        <use href="#shine" transform="translate(575 436) rotate(14) scale(.67)"/>
+      </svg>
+    </button>
+    <div class="action">
+      <button type="button" class="primary" id="open">
+        <svg viewBox="0 0 30 26" width="26" height="23" fill="none" aria-hidden="true">
+          <rect x="2" y="4" width="26" height="19" rx="3" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M3 6L15 15L27 6M3 21L11 14M27 21L19 14" stroke="currentColor" stroke-width="1.5"/>
+          <path fill="currentColor" d="M15 18C11 15 8 12 11 10Q13 9 15 11Q17 9 19 10C22 12 19 15 15 18"/>
+        </svg>
+        Open your surprise
+      </button>
+    </div>
+  </section>
+</main>
+
+<dialog id="overlay" aria-label="A little keepsake">
+  <div class="panel" id="memory" hidden>
+    <figure id="polaroid">
+      <svg class="pressed left" viewBox="0 0 150 190" aria-hidden="true">
+        <use href="#branch" transform="translate(141 182) rotate(-28) scale(.76 .79)"/>
+        <use href="#spray" transform="translate(135 190) rotate(-12) scale(.88 .86)"/>
+        <use href="#daisy" transform="translate(63 100) rotate(-22) scale(.91 .81)"/>
+        <use href="#shine" transform="translate(24 33) scale(.62)"/>
+      </svg>
+      <svg class="pressed right" viewBox="0 0 150 210" aria-hidden="true">
+        <use href="#spear" transform="translate(4 184) rotate(22) scale(-1.21 .9)"/>
+        <use href="#bud" transform="translate(83 82) rotate(33) scale(1 1.12)"/>
+        <use href="#spray" transform="translate(10 175) rotate(66) scale(.73 .65)"/>
+        <use href="#inkHeart" transform="translate(98 183) rotate(20) scale(.84)"/>
+      </svg>
+      <div id="picture">
+        <img id="photo" alt="" draggable="false" hidden>
+        <svg id="drawing" viewBox="0 0 300 300" aria-hidden="true" hidden></svg>
+      </div>
+      <figcaption class="hand" id="caption" aria-live="polite"></figcaption>
+    </figure>
+    <div class="navigation">
+      <button type="button" id="prev" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5L8 12L15 19"/></svg></button>
+      <span id="count" aria-live="polite"></span>
+      <button type="button" id="next" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L16 12L9 19"/></svg></button>
+    </div>
+    <button type="button" class="return" id="back">Back to my flowers</button>
+  </div>
+  <div class="panel" id="letter" hidden>
+    <article id="paper" tabindex="-1">
+      <svg class="decoration" viewBox="0 0 160 47" aria-hidden="true">
+        <use href="#heart" transform="translate(80 24) rotate(-9) scale(.91)"/>
+        <path d="M7 25Q26 22 55 25M105 25Q126 24 153 25" stroke="#dba077" fill="none" stroke-width="1.5"/>
+        <use href="#glint" transform="translate(40 24) scale(.45)"/><use href="#glint" transform="translate(120 24) scale(.45)"/>
+      </svg>
+      <p id="recipient" class="hand"></p>
+      <p id="message"></p>
+      <p id="ending" class="hand"></p>
+      <p class="hand" id="sender"></p>
+      <div class="fold topFold"></div><div class="fold bottomFold"></div>
+    </article>
+    <button class="primary" id="replay" type="button">Make them bloom again</button>
+    <button type="button" class="return" id="close">Back to my flowers</button>
+  </div>
+</dialog>
+<script type="application/json" id="words">__WORDS__</script>
+<script type="application/json" id="photos">[<!-- PHOTOS -->]</script>
+<script>
+/* SCRIPT */
+</script>
+</body>
+</html>
